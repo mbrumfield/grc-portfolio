@@ -1,14 +1,14 @@
-# Control Implementation Statements and Sample Evidence
+# Control Assessment: Implementation Statements and Sample Evidence
 
 *Fictional scenario for demonstration purposes.*
 
-This page documents the control responses I completed in **Compyl**, a governance, risk, and compliance (GRC) platform, for the City of Municipality's municipal data warehouse. For each selected NIST SP 800-53 Rev 5 control, I wrote an implementation statement describing *how* the control is met in this environment, and identified the sample evidence an assessor would request to verify it.
+This page documents a simulated control assessment of the City of Municipality's municipal data warehouse, completed in **Compyl**, a governance, risk, and compliance (GRC) platform. For each selected NIST SP 800-53 Rev 5 control, I identified the control as it exists in the environment, wrote a response describing *how* it is implemented, and listed the sample evidence an auditor would request to verify it.
 
 ## Assignment
 
-From the full NIST SP 800-53 Rev 5 control catalog loaded in Compyl, select 65 controls that are relevant to the system, then for each one:
+Simulate a risk assessment or audit of the system. From the NIST SP 800-53 Rev 5 control catalog loaded in Compyl, choose 65 controls relevant to the system, then for each one:
 
-1. Provide a **control response** that explains the implementation specifically enough to be tested.
+1. Identify the control as **in place** and provide a **response** that explains the implementation specifically enough to be tested.
 2. List **sample evidence** that would demonstrate the control is operating.
 
 The system was categorized **High** (see [01-system-categorization](../01-system-categorization/)), and the baseline selection control (PL-10) documents the use of the **NIST SP 800-53 Rev 5 High baseline**.
