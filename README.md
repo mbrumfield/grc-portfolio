@@ -35,7 +35,7 @@ Contents
 | -------------------------------------------------- | ------------------------------------------------------------------------------------------- |
 | [System categorization](01-system-categorization/) | Information types, impact levels, rationale                                                 |
 | [Policies](02-policies/)                           | Security Awareness and Training, Asset Management, Data Classification, Business Continuity |
-| [Control mapping](03-controls/)                    | Policy-to-NIST 800-53 traceability                                                          |
+| [Control Assessment](03-controls/)                    | Simulated assessment of 65 NIST SP 800-53 Rev 5 controls, with responses and sample evidence                                                    |
 | [Risk assessment](04-risk/)                        | Risk register, summary, treatment                                                           |
 | [Presentation](05-presentation/)                   | Executive overview and the case for operationalization                                      |
 
